@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialForge AI - Dashboard de Criadores</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <h1>SocialForge AI</h1>
+            </div>
+            <nav class="nav-links" id="user-menu">
+                <div class="user-info">
+                    <span id="user-name">Criador</span>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <!-- Dashboard Section -->
+            <section class="dashboard-stats grid-cards">
+                <div class="stat-card">
+                    <div class="stat-icon">👥 Seguidores</div>
+                    <div class="stat-number" id="total-followers">12,847</div>
+                    <div class="stat-change positive">+8.2%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">❤️ Engajamentos</div>
+                    <div class="stat-number" id="total-engagement">45,231</div>
+                    <div class="stat-change positive">+12.5%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">👀 Impressões</div>
+                    <div class="stat-number" id="total-impressions">248,900</div>
+                    <div class="stat-change positive">+5.8%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📈 Taxa de Engagement</div>
+                    <div class="stat-number" id="engagement-rate">3.4%</div>
+                    <div class="stat-change negative">-0.2%</div>
+                </div>
+            </div>
+
+            <!-- AI Insights Section -->
+            <section class="ai-insights">
+                <div class="insight-header">
+                    <span class="ai-badge">🧠 IA Insights</span>
+                    <button id="generate-insights-btn" class="btn-primary">Gerar Insights IA</button>
+                </div>
+                <div id="ai-insights-content" class="insights-grid">
+                    <p>Carregue insights com o botão acima...</p>
+                </div>
+            </section>
+
+            <!-- Content Performance -->
+            <section class="content-performance">
+                <h2>Performance de Conteúdo</h2>
+                <div class="filters">
+                    <select id="content-filter">
+                        <option value="all">Todos</option>
+                        <option value="instagram">Instagram</option>
+                        <option value="twitter">Twitter</option>
+                    </select>
+                    <select id="period-filter">
+                        <option value="7d">7 dias</option>
+                        <option value="30d">30 dias</option>
+                        <option value="90d">90 dias</option>
+                    </select>
+                </div>
+                <div id="content-grid" class="content-grid">
+                    <!-- Content items populated by JS -->
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>SocialForge AI — Criado para portfólio Capgemini START | 2026</p>
+        </footer>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/api-client.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

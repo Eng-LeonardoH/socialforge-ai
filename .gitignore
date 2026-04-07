@@ -1,0 +1,35 @@
+# Dependências
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Env vars
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Build
+dist/
+build/
+coverage/
+
+# Uploads
+uploads/
+public/uploads/
+
+# Docker
+docker-compose.override.yml
